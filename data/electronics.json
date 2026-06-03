@@ -1,0 +1,40 @@
+{
+  "categoryName": "Електроніка",
+  "items": [
+    {
+      "id": 1,
+      "name": "Смартфон UltraX Pro",
+      "shortname": "ultrax-pro",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Потужний смартфон з AMOLED-дисплеєм 6.7\", 256 ГБ пам'яті та камерою 108 Мп.",
+      "price": 18999
+    },
+    {
+      "id": 2,
+      "name": "Ноутбук SwiftBook 15",
+      "shortname": "swiftbook-15",
+      "description": "Lorem ipsum dolor sit amet. Ультратонкий ноутбук з процесором Intel Core i7, 16 ГБ RAM та SSD 512 ГБ.",
+      "price": 34500
+    },
+    {
+      "id": 3,
+      "name": "Навушники SoundPods",
+      "shortname": "soundpods",
+      "description": "Бездротові навушники TWS з активним шумопоглинанням. Час роботи до 30 годин.",
+      "price": 3200
+    },
+    {
+      "id": 4,
+      "name": "Планшет TabView 10",
+      "shortname": "tabview-10",
+      "description": "Lorem ipsum consectetur adipiscing. 10.5\" планшет з 4G, 128 ГБ пам'яті, ідеальний для навчання.",
+      "price": 12400
+    },
+    {
+      "id": 5,
+      "name": "Смарт-годинник FitPulse",
+      "shortname": "fitpulse",
+      "description": "Спортивний смарт-годинник з GPS, моніторингом серцевого ритму та SPO2. Водозахист IP68.",
+      "price": 4750
+    }
+  ]
+}

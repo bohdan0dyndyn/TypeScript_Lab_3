@@ -1,0 +1,47 @@
+{
+  "categoryName": "Спорт",
+  "items": [
+    {
+      "id": 1,
+      "name": "Велосипед TrailRider 26",
+      "shortname": "trailrider",
+      "description": "Гірський велосипед із 21-швидкісною трансмісією Shimano та алюмінієвою рамою. Підходить для трейлів.",
+      "price": 8900
+    },
+    {
+      "id": 2,
+      "name": "Гантелі AdjustSet 2–20 кг",
+      "shortname": "adjustset",
+      "description": "Lorem ipsum dolor sit amet. Набір регульованих гантель з кроком 2 кг. Компактне зберігання, сталеве покриття.",
+      "price": 3200
+    },
+    {
+      "id": 3,
+      "name": "Йога-мат EcoFlex",
+      "shortname": "ecoflex",
+      "description": "Нековзний килимок для йоги з натурального каучуку, товщина 6 мм. Розмір 183×61 см.",
+      "price": 680
+    },
+    {
+      "id": 4,
+      "name": "Скакалка SpeedRope Pro",
+      "shortname": "speedrope",
+      "description": "Швидкісна скакалка з підшипниками та регульованою ручкою для кросфіту та боксу.",
+      "price": 420
+    },
+    {
+      "id": 5,
+      "name": "Рюкзак TrailPack 30L",
+      "shortname": "trailpack",
+      "description": "Lorem ipsum adipiscing elit. Туристичний рюкзак із системою вентиляції спини та дощовиком. Об'єм 30 л.",
+      "price": 1950
+    },
+    {
+      "id": 6,
+      "name": "Тенісна ракетка AcePower",
+      "shortname": "acepower",
+      "description": "Легка ракетка для аматорів і напівпрофесіоналів. Вага 280 г, карбонова рамка.",
+      "price": 1350
+    }
+  ]
+}

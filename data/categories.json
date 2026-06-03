@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Електроніка",
+    "shortname": "electronics",
+    "notes": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Категорія включає смартфони, ноутбуки та аксесуари."
+  },
+  {
+    "id": 2,
+    "name": "Одяг",
+    "shortname": "clothing",
+    "notes": "Lorem ipsum dolor sit amet. Широкий вибір сезонного одягу для всіх вікових груп."
+  },
+  {
+    "id": 3,
+    "name": "Книги",
+    "shortname": "books",
+    "notes": "Lorem ipsum dolor sit amet, consectetur. Художня і навчальна література різних жанрів."
+  },
+  {
+    "id": 4,
+    "name": "Спорт",
+    "shortname": "sport",
+    "notes": ""
+  }
+]

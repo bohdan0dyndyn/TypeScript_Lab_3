@@ -1,0 +1,47 @@
+{
+  "categoryName": "Одяг",
+  "items": [
+    {
+      "id": 1,
+      "name": "Куртка Alpine Wind",
+      "shortname": "alpine-wind",
+      "description": "Lorem ipsum dolor sit amet. Утеплена куртка з мембраною, вітро- та водонепроникна. Розміри S–XXL.",
+      "price": 2890
+    },
+    {
+      "id": 2,
+      "name": "Джинси ClassicFit",
+      "shortname": "classicfit",
+      "description": "Класичні джинси прямого крою з щільного денімового полотна. 98% бавовна.",
+      "price": 1250
+    },
+    {
+      "id": 3,
+      "name": "Светр WoolWarm",
+      "shortname": "woolwarm",
+      "description": "Lorem ipsum adipiscing elit. М'який светр з вовни меріно, ідеальний для прохолодної погоди.",
+      "price": 1680
+    },
+    {
+      "id": 4,
+      "name": "Кросівки UrbanStep",
+      "shortname": "urbanstep",
+      "description": "Легкі міські кросівки з піносітки, амортизуюча підошва, зручні для щоденного носіння.",
+      "price": 2100
+    },
+    {
+      "id": 5,
+      "name": "Шапка PolarBeanie",
+      "shortname": "polarbeanie",
+      "description": "Тепла шапка з флісовим підкладом. Універсальний розмір, 12 кольорів у наявності.",
+      "price": 380
+    },
+    {
+      "id": 6,
+      "name": "Футболка EcoSoft",
+      "shortname": "ecosoft",
+      "description": "Lorem ipsum consectetur. Футболка з органічної бавовни, гіпоалергенна, дихаючий матеріал.",
+      "price": 490
+    }
+  ]
+}
